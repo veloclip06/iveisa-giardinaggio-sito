@@ -16,7 +16,7 @@ export function Header() {
   const { waGenerico } = useContactLinks();
 
   return (
-    <header className="sticky top-0 z-[100] border-b border-[#E7E0D2] bg-cream/93 backdrop-blur-sm">
+    <header className="sticky top-0 z-[100] border-b border-[#E7E0D2] bg-[rgba(250,248,244,0.93)] backdrop-blur-[8px]">
       <div className="mx-auto flex h-[68px] max-w-container items-center justify-between gap-4 px-5">
         <Link
           to="/#top"
