@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Giardiniere a Poggibonsi e Valdelsa | Iveisa Giardinaggio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manutenzione giardini a Poggibonsi, Colle di Val d'Elsa e Valdelsa: taglio erba, siepi, potature. Preventivo scritto in 24 ore, fattura, foto a fine lavoro. Scrivici su WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Giardiniere a Poggibonsi e Valdelsa | Iveisa Giardinaggio">
+  <meta property="og:description" content="Manutenzione giardini a Poggibonsi, Colle di Val d'Elsa e Valdelsa: taglio erba, siepi, potature. Preventivo scritto in 24 ore, fattura, foto a fine lavoro.">
+  <meta property="og:image" content="[PLACEHOLDER_OG_IMAGE — 1200x630, da produrre]">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <!-- JSON-LD LocalBusiness. Campi da aggiungere in futuro (NON ora):
+       "aggregateRating" solo con recensioni vere; "url" del profilo Google
+       solo a verifica completata; "openingHours". Tenere areaServed allineato
+       con content/areas.js. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Iveisa Giardinaggio",
+    "description": "Manutenzione del verde in Valdelsa: taglio erba e prati, siepi, potature, piantumazione, pulizia aree verdi, smaltimento sfalci a norma. Preventivo scritto in 24 ore, fattura e foto a fine intervento.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Poggibonsi", "addressRegion": "SI", "addressCountry": "IT" },
+    "telephone": "[NUMERO_TELEFONO]",
+    "priceRange": "€€",
+    "areaServed": ["Poggibonsi", "Colle di Val d'Elsa", "San Gimignano", "Casole d'Elsa", "Monteriggioni", "Staggia Senese", "Gracciano"]
+  }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body { margin: 0; font-family: 'Source Sans 3', system-ui, sans-serif; background: #FAF8F4; color: #3B4652; --blu: #16344F; --blu-scuro: #0C2136; -webkit-font-smoothing: antialiased; }
+    * { box-sizing: border-box; }
+    ::selection { background: #16344F; color: #FAF8F4; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  </style>
+</helmet>
+
+<header data-screen-label="Header" style="position:sticky;top:0;z-index:100;background:rgba(250,248,244,0.93);backdrop-filter:blur(8px);border-bottom:1px solid #E7E0D2">
+  <div style="max-width:1100px;margin:0 auto;height:68px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+    <a href="#top" style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:19px;color:var(--blu);text-decoration:none;letter-spacing:-0.01em;white-space:nowrap">Iveisa <span style="font-weight:600;color:#5A6B7C">Giardinaggio</span></a>
+    <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+      <nav style="display:flex;gap:26px">
+        <a href="#servizi" style="color:#3B4652;text-decoration:none;font-weight:600;font-size:16px" style-hover="color:var(--blu)">Servizi</a>
+        <a href="#manutenzione" style="color:#3B4652;text-decoration:none;font-weight:600;font-size:16px" style-hover="color:var(--blu)">Manutenzione</a>
+        <a href="#come-funziona" style="color:#3B4652;text-decoration:none;font-weight:600;font-size:16px" style-hover="color:var(--blu)">Come funziona</a>
+        <a href="#zona" style="color:#3B4652;text-decoration:none;font-weight:600;font-size:16px" style-hover="color:var(--blu)">Zona</a>
+        <a href="#contatti" style="color:#3B4652;text-decoration:none;font-weight:600;font-size:16px" style-hover="color:var(--blu)">Contatti</a>
+      </nav>
+    </sc-if>
+    <a href="{{ waGenerico }}" style="display:inline-flex;align-items:center;gap:8px;background:#1BA94C;color:#FFFFFF;font-weight:700;font-size:16px;padding:11px 18px;border-radius:10px;text-decoration:none;min-height:44px;white-space:nowrap;transition:background 0.15s ease" style-hover="background:#15803A">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+      <span>Scrivici su WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section data-screen-label="Hero" style="background:#FAF8F4;padding:clamp(56px,8vw,100px) 24px clamp(64px,9vw,110px)">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(36px,5vw,64px);align-items:center;animation:fadeUp 0.6s ease both">
+      <div>
+        <h1 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-0.02em;color:var(--blu);margin:0 0 20px;text-wrap:balance">Il giardiniere che risponde, viene, e ti lascia il giardino in ordine.</h1>
+        <p style="font-size:clamp(18px,2vw,20px);line-height:1.6;margin:0 0 28px;max-width:56ch">Manutenzione del verde a Poggibonsi, Colle di Val d'Elsa e in tutta la Valdelsa. Preventivo scritto entro 24 ore, lavoro in regola con fattura, e le foto del risultato a fine intervento.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+          <a href="{{ waGenerico }}" style="display:inline-flex;align-items:center;gap:10px;background:#1BA94C;color:#FFFFFF;font-weight:700;font-size:18px;padding:16px 30px;border-radius:10px;text-decoration:none;min-height:52px;transition:background 0.15s ease, transform 0.15s ease" style-hover="background:#15803A;transform:translateY(-1px)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+            <span>Scrivici su WhatsApp</span>
+          </a>
+          <a href="{{ telHref }}" style="display:inline-flex;align-items:center;gap:8px;border:1.6px solid var(--blu);color:var(--blu);font-weight:600;font-size:17px;padding:14px 24px;border-radius:10px;text-decoration:none;min-height:52px;transition:background 0.15s ease, color 0.15s ease" style-hover="background:var(--blu);color:#FAF8F4">Chiama: {{ phone }}</a>
+        </div>
+        <p style="font-size:15px;color:#75808C;margin:16px 0 0">Rispondiamo in giornata. Il preventivo è gratuito e senza impegno.</p>
+      </div>
+      <div style="aspect-ratio:4/3;border-radius:16px;border:1px dashed #CFC5B0;background:repeating-linear-gradient(135deg,#F0EBE0 0 12px,#F6F2E9 12px 24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center">
+        <span style="font-family:monospace;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;background:#FFFDF9;border:1px solid #E2DACB;border-radius:6px;padding:4px 10px;color:#7A7260">Foto in arrivo</span>
+        <span style="font-family:monospace;font-size:12.5px;line-height:1.6;color:#8A8271;max-width:36ch">[FOTO_HERO — giardino reale curato in Valdelsa, orizzontale, luce naturale. No stock, no AI.]</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Trust bar" style="background:#F1EDE5;padding:28px 24px">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
+      <div style="display:flex;align-items:center;gap:13px">
+        <span style="width:46px;height:46px;flex:none;border-radius:12px;background:#FFFDF9;border:1px solid #E2DACB;display:flex;align-items:center;justify-content:center"><img src="icons/documento.svg" alt="" width="24" height="24"></span>
+        <span style="font-weight:700;font-size:16.5px;color:var(--blu)">Preventivo scritto in 24 ore</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:13px">
+        <span style="width:46px;height:46px;flex:none;border-radius:12px;background:#FFFDF9;border:1px solid #E2DACB;display:flex;align-items:center;justify-content:center"><img src="icons/orologio.svg" alt="" width="24" height="24"></span>
+        <span style="font-weight:700;font-size:16.5px;color:var(--blu)">Fattura e assicurazione</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:13px">
+        <span style="width:46px;height:46px;flex:none;border-radius:12px;background:#FFFDF9;border:1px solid #E2DACB;display:flex;align-items:center;justify-content:center"><img src="icons/fotocamera.svg" alt="" width="24" height="24"></span>
+        <span style="font-weight:700;font-size:16.5px;color:var(--blu)">Foto a fine intervento</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:13px">
+        <span style="width:46px;height:46px;flex:none;border-radius:12px;background:#FFFDF9;border:1px solid #E2DACB;display:flex;align-items:center;justify-content:center"><img src="icons/pin.svg" alt="" width="24" height="24"></span>
+        <span style="font-weight:700;font-size:16.5px;color:var(--blu)">Valdelsa, entro 20 km</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Problema" style="background:#FAF8F4;padding:clamp(64px,9vw,112px) 24px">
+    <div style="max-width:780px;margin:0 auto;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 35%">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-0.01em;color:var(--blu);margin:0 0 22px;text-wrap:balance">Il problema non è trovare un giardiniere. È trovarne uno che risponde.</h2>
+      <p style="font-size:18px;line-height:1.68;margin:0 0 16px">Chi ha un giardino lo sa: il difficile non è il taglio dell'erba, è tutto il resto. Il giardiniere che non richiama. Il preventivo detto a voce e poi "aggiustato" alla fine. L'appuntamento saltato senza una parola. E il giardino che intanto cresce.</p>
+      <p style="font-size:18px;line-height:1.68;margin:0 0 16px">Noi lavoriamo al contrario: rispondiamo quando ci scrivi, mettiamo il preventivo per iscritto prima di iniziare, veniamo il giorno concordato, e quando abbiamo finito ti mandiamo le foto del lavoro. Tutto con fattura.</p>
+      <p style="font-size:18px;line-height:1.68;margin:0 0 24px">Niente promesse: è semplicemente il nostro modo di lavorare, e lo puoi verificare dal primo messaggio.</p>
+      <a href="{{ waGenerico }}" style="font-weight:700;font-size:17px;color:#15803A;text-decoration:underline;text-underline-offset:4px">Mettici alla prova: scrivici su WhatsApp →</a>
+    </div>
+  </section>
+
+  <section id="servizi" data-screen-label="Servizi" style="background:#F1EDE5;padding:clamp(64px,9vw,112px) 24px">
+    <div style="max-width:1100px;margin:0 auto;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 25%">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-0.01em;color:var(--blu);margin:0 0 12px">Cosa facciamo</h2>
+      <p style="font-size:18px;line-height:1.6;margin:0 0 36px;max-width:64ch">Manutenzione del verde, fatta bene e con costanza. Questi sono gli interventi che copriamo oggi.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px">
+        <sc-for list="{{ services }}" as="s" hint-placeholder-count="6">
+          <div id="{{ s.id }}" style="background:#FFFDF9;border:1px solid #E2DACB;border-radius:12px;padding:26px;transition:border-color 0.15s ease, transform 0.15s ease" style-hover="border-color:var(--blu);transform:translateY(-2px)">
+            <span style="width:52px;height:52px;border-radius:12px;background:#F1EDE5;display:flex;align-items:center;justify-content:center;margin-bottom:16px"><img src="icons/{{ s.icon }}.svg" alt="" width="28" height="28" loading="lazy"></span>
+            <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;color:var(--blu);margin:0 0 8px">{{ s.title }}</h3>
+            <p style="font-size:16.5px;line-height:1.6;margin:0">{{ s.description }}</p>
+          </div>
+        </sc-for>
+      </div>
+      <p style="font-size:17px;line-height:1.6;margin:32px 0 0;color:#5A6470">Non trovi quello che ti serve? <a href="{{ waGenerico }}" style="color:var(--blu);font-weight:600">Scrivici comunque</a>: se non è un lavoro per noi, te lo diciamo subito e onestamente.</p>
+    </div>
+  </section>
+
+  <section id="manutenzione" data-screen-label="Manutenzione programmata" style="background:var(--blu);padding:clamp(72px,10vw,120px) 24px">
+    <div style="max-width:900px;margin:0 auto;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 25%">
+      <p style="font-family:'Bricolage Grotesque',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#DDA95C;margin:0 0 14px">La formula che preferiscono i nostri clienti</p>
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-0.01em;color:#F7F3EA;margin:0 0 18px;text-wrap:balance">Manutenzione programmata: il giardino in ordine tutto l'anno, senza doverci pensare.</h2>
+      <p style="font-size:18.5px;line-height:1.65;color:rgba(247,243,234,0.85);margin:0 0 32px;max-width:62ch">Invece di chiamare un giardiniere ogni volta che l'erba è già alta, concordiamo insieme un calendario: noi veniamo quando serve, tu non devi ricordarti di niente.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;margin:0 0 36px">
+        <div style="display:flex;gap:12px;align-items:flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DDA95C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M4 12l5 5L20 6"></path></svg><span style="font-size:17px;line-height:1.5;color:#F7F3EA">Calendario concordato in base al tuo giardino e alla stagione</span></div>
+        <div style="display:flex;gap:12px;align-items:flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DDA95C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M4 12l5 5L20 6"></path></svg><span style="font-size:17px;line-height:1.5;color:#F7F3EA">Prezzo definito in anticipo, per iscritto: nessuna sorpresa</span></div>
+        <div style="display:flex;gap:12px;align-items:flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DDA95C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M4 12l5 5L20 6"></path></svg><span style="font-size:17px;line-height:1.5;color:#F7F3EA">Foto dopo ogni passaggio, anche se non sei in casa</span></div>
+        <div style="display:flex;gap:12px;align-items:flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DDA95C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M4 12l5 5L20 6"></path></svg><span style="font-size:17px;line-height:1.5;color:#F7F3EA">Priorità sugli interventi extra quando ti servono</span></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+        <a href="{{ waManutenzione }}" style="display:inline-flex;align-items:center;gap:10px;background:#1BA94C;color:#FFFFFF;font-weight:700;font-size:18px;padding:16px 30px;border-radius:10px;text-decoration:none;min-height:52px;transition:background 0.15s ease, transform 0.15s ease" style-hover="background:#15803A;transform:translateY(-1px)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+          <span>Chiedi un preventivo per la manutenzione</span>
+        </a>
+        <span style="font-size:15px;color:rgba(247,243,234,0.7)">Preventivo gratuito e senza impegno.</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Seconde case" style="background:#FAF8F4;padding:clamp(64px,9vw,112px) 24px">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(36px,5vw,64px);align-items:center;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 25%">
+      <div>
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-0.01em;color:var(--blu);margin:0 0 20px;text-wrap:balance">Hai una casa in Valdelsa ma vivi altrove? Il giardino è in buone mani.</h2>
+        <p style="font-size:18px;line-height:1.68;margin:0 0 16px">Molti dei giardini che curiamo appartengono a chi in Valdelsa non ci abita tutto l'anno: seconde case, case vacanza, agriturismi e B&amp;B. Per chi è lontano, il problema non è il prezzo: è potersi fidare senza esserci.</p>
+        <p style="font-size:18px;line-height:1.68;margin:0 0 24px">Per questo dopo ogni intervento mandiamo un report con le foto del lavoro fatto. Tu vedi il giardino in ordine dal telefono, ovunque sei. E se arrivano ospiti, lo trovi pronto.</p>
+        <div style="display:flex;flex-direction:column;gap:11px;margin:0 0 30px">
+          <div style="display:flex;gap:12px;align-items:flex-start"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C08A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M4 12l5 5L20 6"></path></svg><span style="font-size:17px;line-height:1.5">Interventi programmati anche quando non ci sei</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C08A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M4 12l5 5L20 6"></path></svg><span style="font-size:17px;line-height:1.5">Report fotografico dopo ogni passaggio</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C08A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M4 12l5 5L20 6"></path></svg><span style="font-size:17px;line-height:1.5">Giardino pronto per il tuo arrivo o per i tuoi ospiti</span></div>
+        </div>
+        <a href="{{ waSecondeCase }}" style="display:inline-flex;align-items:center;gap:10px;background:#1BA94C;color:#FFFFFF;font-weight:700;font-size:17px;padding:15px 26px;border-radius:10px;text-decoration:none;min-height:48px;transition:background 0.15s ease" style-hover="background:#15803A">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+          <span>Parliamone su WhatsApp</span>
+        </a>
+      </div>
+      <div style="aspect-ratio:4/3;border-radius:16px;border:1px dashed #CFC5B0;background:repeating-linear-gradient(135deg,#F0EBE0 0 12px,#F6F2E9 12px 24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center">
+        <span style="font-family:monospace;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;background:#FFFDF9;border:1px solid #E2DACB;border-radius:6px;padding:4px 10px;color:#7A7260">Foto in arrivo</span>
+        <span style="font-family:monospace;font-size:12.5px;line-height:1.6;color:#8A8271;max-width:36ch">[FOTO — report fotografico inviato su WhatsApp dopo un passaggio]</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="come-funziona" data-screen-label="Come funziona" style="background:#F1EDE5;padding:clamp(64px,9vw,112px) 24px">
+    <div style="max-width:1100px;margin:0 auto;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 25%">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-0.01em;color:var(--blu);margin:0 0 40px">Come funziona</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px">
+        <div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:44px;color:#C08A3E;line-height:1;margin-bottom:12px">1</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;color:var(--blu);margin:0 0 8px">Scrivici</h3>
+          <p style="font-size:16.5px;line-height:1.6;margin:0">Mandaci un messaggio su WhatsApp, anche solo due foto del giardino e il comune dove si trova.</p>
+        </div>
+        <div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:44px;color:#C08A3E;line-height:1;margin-bottom:12px">2</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;color:var(--blu);margin:0 0 8px">Preventivo scritto in 24 ore</h3>
+          <p style="font-size:16.5px;line-height:1.6;margin:0">Se serve facciamo un sopralluogo gratuito. Poi ricevi un preventivo chiaro, per iscritto, con tutte le voci.</p>
+        </div>
+        <div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:44px;color:#C08A3E;line-height:1;margin-bottom:12px">3</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;color:var(--blu);margin:0 0 8px">Veniamo il giorno concordato</h3>
+          <p style="font-size:16.5px;line-height:1.6;margin:0">Fissiamo una data e la rispettiamo. Se qualcosa cambia, ti avvisiamo noi — non sparisce nessuno.</p>
+        </div>
+        <div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:44px;color:#C08A3E;line-height:1;margin-bottom:12px">4</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;color:var(--blu);margin:0 0 8px">Ricevi le foto del lavoro finito</h3>
+          <p style="font-size:16.5px;line-height:1.6;margin:0">A fine intervento ti mandiamo le foto del risultato e portiamo via tutti gli sfalci. Con fattura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <sc-if value="{{ showGallery }}" hint-placeholder-val="{{ true }}">
+    <section data-screen-label="Galleria" style="background:#FAF8F4;padding:clamp(64px,9vw,112px) 24px">
+      <div style="max-width:1100px;margin:0 auto;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 25%">
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-0.01em;color:var(--blu);margin:0 0 12px">I lavori parlano da soli</h2>
+        <p style="font-size:18px;line-height:1.6;margin:0 0 36px;max-width:64ch">Una selezione di interventi recenti in zona, prima e dopo.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px">
+          <sc-for list="{{ gallery }}" as="g" hint-placeholder-count="3">
+            <figure style="margin:0;background:#FFFDF9;border:1px solid #E2DACB;border-radius:14px;overflow:hidden">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px">
+                <div style="position:relative;aspect-ratio:4/3;background:repeating-linear-gradient(135deg,#F0EBE0 0 12px,#F6F2E9 12px 24px);display:flex;align-items:center;justify-content:center">
+                  <span style="position:absolute;top:10px;left:10px;font-family:monospace;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;background:rgba(22,52,79,0.85);color:#F7F3EA;padding:3px 8px;border-radius:6px">Prima</span>
+                  <span style="font-family:monospace;font-size:11.5px;color:#8A8271">Foto in arrivo</span>
+                </div>
+                <div style="position:relative;aspect-ratio:4/3;background:repeating-linear-gradient(135deg,#F0EBE0 0 12px,#F6F2E9 12px 24px);display:flex;align-items:center;justify-content:center">
+                  <span style="position:absolute;top:10px;left:10px;font-family:monospace;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;background:rgba(22,52,79,0.85);color:#F7F3EA;padding:3px 8px;border-radius:6px">Dopo</span>
+                  <span style="font-family:monospace;font-size:11.5px;color:#8A8271">Foto in arrivo</span>
+                </div>
+              </div>
+              <figcaption style="padding:15px 18px;font-size:15.5px;line-height:1.5"><strong style="color:var(--blu)">{{ g.comune }}</strong> · {{ g.label }}</figcaption>
+            </figure>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{ showReviews }}" hint-placeholder-val="{{ true }}">
+    <section data-screen-label="Recensioni" style="background:#F1EDE5;padding:clamp(64px,9vw,112px) 24px">
+      <div style="max-width:1100px;margin:0 auto;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 25%">
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-0.01em;color:var(--blu);margin:0 0 36px">Cosa dicono i clienti</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px">
+          <sc-for list="{{ reviews }}" as="r" hint-placeholder-count="3">
+            <div style="background:#FFFDF9;border:1.5px dashed #D8CFBC;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px">
+              <sc-if value="{{ r.isPlaceholder }}" hint-placeholder-val="{{ true }}">
+                <span style="align-self:flex-start;font-family:monospace;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;background:#F1EDE5;color:#7A7260;padding:4px 10px;border-radius:6px">Segnaposto</span>
+              </sc-if>
+              <span style="font-size:17px;letter-spacing:3px;color:{{ r.starColor }}" aria-hidden="true">★★★★★</span>
+              <p style="font-size:16.5px;line-height:1.6;margin:0;font-style:italic;color:#5A6470">{{ r.text }}</p>
+              <span style="font-weight:700;font-size:15.5px;color:var(--blu)">{{ r.author }} · {{ r.comune }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+  <section id="zona" data-screen-label="Zona servita" style="background:#FAF8F4;padding:clamp(64px,9vw,112px) 24px">
+    <div style="max-width:820px;margin:0 auto;text-align:center;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 30%">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-0.01em;color:var(--blu);margin:0 0 14px">Dove lavoriamo</h2>
+      <p style="font-size:18px;line-height:1.6;margin:0 0 28px">Siamo di Poggibonsi e lavoriamo in tutta la Valdelsa, entro circa 20 km:</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 28px">
+        <sc-for list="{{ areas }}" as="area" hint-placeholder-count="7">
+          <span style="display:inline-flex;align-items:center;gap:7px;background:#F1EDE5;border:1px solid #E2DACB;color:var(--blu);font-weight:600;font-size:16px;padding:10px 18px;border-radius:999px"><img src="icons/pin.svg" alt="" width="15" height="15" loading="lazy">{{ area }}</span>
+        </sc-for>
+      </div>
+      <p style="font-size:17px;line-height:1.6;margin:0;color:#5A6470">Per case vacanza e agriturismi arriviamo anche un po' più lontano: <a href="{{ waSecondeCase }}" style="color:var(--blu);font-weight:600">scrivici e vediamo insieme</a>.</p>
+    </div>
+  </section>
+
+  <section id="faq" data-screen-label="FAQ" style="background:#F1EDE5;padding:clamp(64px,9vw,112px) 24px">
+    <div style="max-width:780px;margin:0 auto;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 25%">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-0.01em;color:var(--blu);margin:0 0 24px">Domande frequenti</h2>
+      <div style="display:flex;flex-direction:column">
+        <sc-for list="{{ faqItems }}" as="f" hint-placeholder-count="6">
+          <div style="border-bottom:1px solid #DDD4C2">
+            <button onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" style="width:100%;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;padding:19px 4px;font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:19px;color:var(--blu);min-height:52px">
+              <span>{{ f.q }}</span>
+              <span style="flex:none;font-weight:400;font-size:26px;line-height:1;color:#C08A3E;transition:transform 0.2s ease;transform:{{ f.plusTransform }}">+</span>
+            </button>
+            <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+              <p style="font-size:17px;line-height:1.65;margin:0;padding:0 4px 20px;color:#4A5561">{{ f.a }}</p>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti" data-screen-label="CTA finale" style="background:var(--blu);padding:clamp(72px,10vw,120px) 24px">
+    <div style="max-width:760px;margin:0 auto;text-align:center;animation:fadeUp 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 30%">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,4.2vw,44px);line-height:1.15;letter-spacing:-0.01em;color:#F7F3EA;margin:0 0 16px;text-wrap:balance">Vuoi solo un giardino in ordine, senza doverci più pensare?</h2>
+      <p style="font-size:19px;line-height:1.6;color:rgba(247,243,234,0.85);margin:0 0 32px">Scrivici due righe e due foto. Ti rispondiamo in giornata con il primo passo.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center">
+        <a href="{{ waGenerico }}" style="display:inline-flex;align-items:center;gap:10px;background:#1BA94C;color:#FFFFFF;font-weight:700;font-size:18px;padding:16px 30px;border-radius:10px;text-decoration:none;min-height:52px;transition:background 0.15s ease, transform 0.15s ease" style-hover="background:#15803A;transform:translateY(-1px)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+          <span>Scrivici su WhatsApp</span>
+        </a>
+        <a href="{{ telHref }}" style="display:inline-flex;align-items:center;gap:8px;border:1.6px solid rgba(247,243,234,0.65);color:#F7F3EA;font-weight:600;font-size:17px;padding:14px 24px;border-radius:10px;text-decoration:none;min-height:52px;transition:background 0.15s ease" style-hover="background:rgba(247,243,234,0.12)">Chiama: {{ phone }}</a>
+      </div>
+      <p style="font-size:15px;color:rgba(247,243,234,0.65);margin:18px 0 0">Rispondiamo in giornata. Il preventivo è gratuito e senza impegno.</p>
+    </div>
+  </section>
+
+  <footer data-screen-label="Footer" style="background:var(--blu-scuro);padding:48px 24px 40px">
+    <div style="max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px">
+      <div style="max-width:420px">
+        <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;color:#F7F3EA;margin:0 0 6px">Iveisa Giardinaggio — Il verde in ordine, senza pensieri.</p>
+        <p style="font-size:14.5px;color:rgba(247,243,234,0.6);margin:0">{{ legalRow }}</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-start">
+        <a href="{{ telHref }}" style="color:rgba(247,243,234,0.85);font-size:16px;text-decoration:none" style-hover="color:#FFFFFF">Telefono: {{ phone }}</a>
+        <a href="{{ waGenerico }}" style="color:rgba(247,243,234,0.85);font-size:16px;text-decoration:none" style-hover="color:#FFFFFF">WhatsApp</a>
+        <sc-if value="{{ hasEmail }}" hint-placeholder-val="{{ false }}">
+          <a href="{{ emailHref }}" style="color:rgba(247,243,234,0.85);font-size:16px;text-decoration:none" style-hover="color:#FFFFFF">{{ email }}</a>
+        </sc-if>
+        <span style="font-size:13.5px;color:rgba(247,243,234,0.45);margin-top:6px">Privacy e Cookie policy — pagina in preparazione</span>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<sc-if value="{{ showBar }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;bottom:0;left:0;right:0;z-index:120;background:#FFFDF9;border-top:1px solid #E4DCCB;box-shadow:0 -4px 16px rgba(22,52,79,0.08);display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom))">
+    <a href="{{ waGenerico }}" style="flex:1.3;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#1BA94C;color:#FFFFFF;font-weight:700;font-size:16.5px;padding:13px 10px;border-radius:10px;text-decoration:none;min-height:48px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="{{ telHref }}" style="flex:1;display:inline-flex;align-items:center;justify-content:center;border:1.6px solid var(--blu);color:var(--blu);font-weight:700;font-size:16.5px;padding:13px 10px;border-radius:10px;text-decoration:none;min-height:48px">Chiama</a>
+  </div>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;coloreBlu&quot;: { &quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#16344F&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#16344F&quot;, &quot;#0E2A44&quot;, &quot;#1B3F63&quot;, &quot;#22364B&quot;], &quot;section&quot;: &quot;Colori (blu d'ancora — da sostituire con quello del logo)&quot; },
+  &quot;mostraGalleria&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sezioni&quot; },
+  &quot;mostraRecensioni&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sezioni&quot; }
+}">
+class Component extends DCLogic {
+  state = { data: null, isMobile: false, scrolled: false, openFaq: 0 };
+
+  componentDidMount() {
+    document.documentElement.lang = 'it';
+    this.applyBlu();
+    this._onResize = () => {
+      const m = window.innerWidth < 900;
+      if (m !== this.state.isMobile) this.setState({ isMobile: m });
+    };
+    this._onScroll = () => {
+      const s = window.scrollY > 560;
+      if (s !== this.state.scrolled) this.setState({ scrolled: s });
+    };
+    this._onResize();
+    window.addEventListener('resize', this._onResize);
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+
+    Promise.all([
+      import('./content/site.js'),
+      import('./content/services.js'),
+      import('./content/gallery.js'),
+      import('./content/reviews.js'),
+      import('./content/areas.js'),
+      import('./content/faq.js'),
+    ]).then(([a, b, c, d, e, f]) => {
+      this.setState({ data: { site: a.site, services: b.services, gallery: c.gallery, reviews: d.reviews, areas: e.areas, faq: f.faq } });
+    }).catch((err) => console.error('Errore caricamento content/', err));
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+    window.removeEventListener('scroll', this._onScroll);
+  }
+
+  componentDidUpdate() { this.applyBlu(); }
+
+  applyBlu() {
+    const blu = this.props.coloreBlu ?? '#16344F';
+    document.body.style.setProperty('--blu', blu);
+    document.body.style.setProperty('--blu-scuro', 'color-mix(in oklab, ' + blu + ', black 34%)');
+  }
+
+  wa(msg) {
+    const num = this.state.data?.site.whatsapp ?? '[NUMERO_WHATSAPP]';
+    return 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
+  }
+
+  renderVals() {
+    const d = this.state.data;
+    const site = d?.site;
+    const msgs = site?.waMessages ?? {
+      generico: 'Ciao, ho bisogno di un preventivo per il giardino a [comune].',
+      manutenzione: 'Ciao, vorrei un preventivo per la manutenzione programmata del giardino a [comune].',
+      secondeCase: 'Ciao, ho una casa in Valdelsa ma vivo altrove: vorrei informazioni sulla manutenzione a distanza.'
+    };
+    const phone = site?.phone ?? '[NUMERO_TELEFONO]';
+    const email = site?.email ?? '';
+
+    const faqItems = d?.faq.map((f, i) => ({
+      ...f,
+      open: this.state.openFaq === i,
+      plusTransform: this.state.openFaq === i ? 'rotate(45deg)' : 'none',
+      toggle: () => this.setState({ openFaq: this.state.openFaq === i ? null : i }),
+    }));
+
+    const reviews = d?.reviews.filter(r => r.visible).map(r => {
+      const ph = r.author.startsWith('[');
+      return { ...r, isPlaceholder: ph, starColor: ph ? '#C9C2B4' : '#C08A3E' };
+    });
+
+    return {
+      services: d?.services.filter(s => s.visible),
+      gallery: d?.gallery.filter(g => g.visible),
+      reviews,
+      areas: d?.areas,
+      faqItems,
+      phone,
+      telHref: 'tel:' + phone.replace(/\s/g, ''),
+      email,
+      emailHref: 'mailto:' + email,
+      hasEmail: email.length > 0,
+      legalRow: (site?.legalName ?? 'Iveisa di Andries Ion') + ' · P.IVA ' + (site?.piva ?? '[PARTITA_IVA]') + ' · ' + (site?.city ?? 'Poggibonsi (SI)'),
+      waGenerico: this.wa(msgs.generico),
+      waManutenzione: this.wa(msgs.manutenzione),
+      waSecondeCase: this.wa(msgs.secondeCase),
+      showGallery: this.props.mostraGalleria ?? site?.flags.showGallery ?? true,
+      showReviews: this.props.mostraRecensioni ?? site?.flags.showReviews ?? true,
+      isDesktop: !this.state.isMobile,
+      showBar: this.state.isMobile && this.state.scrolled,
+    };
+  }
+}
+</script>
+</body>
+</html>
