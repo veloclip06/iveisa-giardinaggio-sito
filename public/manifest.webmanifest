@@ -1,0 +1,10 @@
+{
+  "name": "Iveisa Giardinaggio",
+  "short_name": "Iveisa",
+  "description": "Manutenzione del verde in Valdelsa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#16344F",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
