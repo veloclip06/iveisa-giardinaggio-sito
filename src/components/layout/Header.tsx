@@ -56,6 +56,7 @@ export function Header() {
               strokeWidth="2.2"
               strokeLinecap="round"
               aria-hidden="true"
+              className={`transition-transform duration-300 ease-in-out ${menuOpen ? "rotate-90" : ""}`}
             >
               {menuOpen ? (
                 <>
@@ -73,20 +74,30 @@ export function Header() {
           </button>
         </div>
       </div>
-      {menuOpen && (
-        <nav className="border-t border-[#E7E0D2] bg-[#FAF8F4] px-4 pb-2 pt-1 lg:hidden">
-          {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={() => setMenuOpen(false)}
-              className="flex min-h-11 items-center border-b border-[#EFE9DC] px-1 text-[17px] font-semibold text-text no-underline transition last:border-b-0 hover:text-blu"
-            >
-              {link.label}
-            </a>
-          ))}
+      <div
+        className={`grid transition-[grid-template-rows] duration-300 ease-in-out lg:hidden ${
+          menuOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+        }`}
+      >
+        <nav className="min-h-0 overflow-hidden" inert={!menuOpen}>
+          <div
+            className={`border-t border-[#E7E0D2] px-4 pb-2 pt-1 transition-opacity duration-300 ${
+              menuOpen ? "opacity-100" : "opacity-0"
+            }`}
+          >
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setMenuOpen(false)}
+                className="flex min-h-11 items-center border-b border-[#EFE9DC] px-1 text-[17px] font-semibold text-text no-underline transition last:border-b-0 hover:text-blu"
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
         </nav>
-      )}
+      </div>
     </header>
   );
 }

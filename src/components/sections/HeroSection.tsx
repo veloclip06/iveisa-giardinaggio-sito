@@ -16,7 +16,7 @@ export function HeroSection() {
           <p className="mb-7 max-w-[56ch] text-[clamp(18px,2vw,20px)] leading-relaxed">
             Manutenzione del verde a Poggibonsi, Colle di Val d&apos;Elsa e in tutta la Valdelsa. Preventivo scritto entro 24 ore, lavoro in regola con fattura, e le foto del risultato a fine intervento.
           </p>
-          <div className="flex flex-wrap items-center gap-3.5">
+          <div id="hero-cta" className="flex flex-wrap items-center gap-3.5">
             <WhatsAppButton href={waGenerico}>Scrivici su WhatsApp</WhatsAppButton>
             <PhoneButton href={telHref}>Chiama: {phone}</PhoneButton>
           </div>
