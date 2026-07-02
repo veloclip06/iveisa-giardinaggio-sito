@@ -6,7 +6,7 @@ export function CtaFinaleSection() {
   const { waGenerico, telHref, phone } = useContactLinks();
 
   return (
-    <section id="contatti" className="bg-blu px-6 py-[clamp(72px,10vw,120px)]">
+    <section id="contatti" className="bg-blu px-5 py-[clamp(72px,10vw,120px)] sm:px-6">
       <div className="mx-auto max-w-[760px] text-center">
         <h2 className="mb-4 text-balance font-display text-[clamp(28px,4.2vw,44px)] font-bold leading-[1.15] tracking-tight text-[#F7F3EA]">
           Vuoi solo un giardino in ordine, senza doverci più pensare?

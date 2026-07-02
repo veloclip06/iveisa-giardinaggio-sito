@@ -9,7 +9,7 @@ const variants: Record<Variant, string> = {
   compact:
     "inline-flex items-center gap-2 bg-whatsapp text-white font-bold text-[17px] px-[26px] py-[15px] rounded-[10px] min-h-12 transition hover:bg-whatsapp-hover",
   header:
-    "inline-flex items-center gap-2 bg-whatsapp text-white font-bold text-base px-[18px] py-[11px] rounded-[10px] min-h-11 whitespace-nowrap transition hover:bg-whatsapp-hover",
+    "inline-flex items-center gap-2 bg-whatsapp text-white font-bold text-[15px] sm:text-base px-3 sm:px-[18px] py-[11px] rounded-[10px] min-h-11 whitespace-nowrap transition hover:bg-whatsapp-hover",
 };
 
 type Props = {
@@ -24,7 +24,7 @@ export function WhatsAppButton({ href, children, variant = "primary", className 
   return (
     <a href={href} className={`${variants[variant]} ${className}`}>
       <WhatsAppIcon size={iconSize} />
-      <span>{children}</span>
+      {children}
     </a>
   );
 }

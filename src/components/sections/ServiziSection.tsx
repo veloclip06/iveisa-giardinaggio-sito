@@ -7,7 +7,7 @@ export function ServiziSection() {
   const visible = services.filter((s) => s.visible);
 
   return (
-    <section id="servizi" className="bg-cream-dark px-6 py-[clamp(64px,9vw,112px)]">
+    <section id="servizi" className="bg-cream-dark px-5 py-[clamp(64px,9vw,112px)] sm:px-6">
       <div className="mx-auto max-w-container">
         <h2 className="mb-3 font-display text-[clamp(28px,4vw,40px)] font-bold leading-[1.15] tracking-tight text-blu">
           Cosa facciamo
@@ -15,7 +15,7 @@ export function ServiziSection() {
         <p className="mb-9 max-w-[64ch] text-lg leading-relaxed">
           Manutenzione del verde, fatta bene e con costanza. Questi sono gli interventi che copriamo oggi.
         </p>
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(290px,1fr))] gap-[18px]">
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,290px),1fr))] gap-[18px]">
           {visible.map((s) => (
             <div
               key={s.id}

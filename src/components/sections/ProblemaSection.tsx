@@ -4,7 +4,7 @@ export function ProblemaSection() {
   const { waGenerico } = useContactLinks();
 
   return (
-    <section className="bg-cream px-6 py-[clamp(64px,9vw,112px)]">
+    <section className="bg-cream px-5 py-[clamp(64px,9vw,112px)] sm:px-6">
       <div className="mx-auto max-w-[780px]">
         <h2 className="mb-[22px] text-balance font-display text-[clamp(28px,4vw,40px)] font-bold leading-[1.15] tracking-tight text-blu">
           Il problema non è trovare un giardiniere. È trovarne uno che risponde.

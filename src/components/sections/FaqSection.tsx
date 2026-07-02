@@ -5,7 +5,7 @@ export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section id="faq" className="bg-cream-dark px-6 py-[clamp(64px,9vw,112px)]">
+    <section id="faq" className="bg-cream-dark px-5 py-[clamp(64px,9vw,112px)] sm:px-6">
       <div className="mx-auto max-w-[780px]">
         <h2 className="mb-6 font-display text-[clamp(28px,4vw,40px)] font-bold leading-[1.15] tracking-tight text-blu">
           Domande frequenti

@@ -7,8 +7,8 @@ export function HeroSection() {
   const { waGenerico, telHref, phone } = useContactLinks();
 
   return (
-    <section className="bg-cream px-6 py-[clamp(56px,8vw,100px)] pb-[clamp(64px,9vw,110px)]">
-      <div className="mx-auto grid max-w-container animate-fade-up grid-cols-1 items-center gap-[clamp(36px,5vw,64px)] min-[440px]:grid-cols-[repeat(auto-fit,minmax(min(100%,440px),1fr))]">
+    <section id="hero" className="bg-cream px-5 py-[clamp(56px,8vw,100px)] pb-[clamp(64px,9vw,110px)] sm:px-6">
+      <div className="mx-auto grid max-w-container animate-fade-up grid-cols-1 items-center gap-[clamp(36px,5vw,64px)] md:grid-cols-2">
         <div>
           <h1 className="mb-5 text-balance font-display text-[clamp(34px,5vw,54px)] font-extrabold leading-[1.08] tracking-tight text-blu">
             Il giardiniere che risponde, viene, e ti lascia il giardino in ordine.

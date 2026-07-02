@@ -43,7 +43,7 @@ export function GalleriaSection() {
   const items = gallery.filter((g) => g.visible);
 
   return (
-    <section className="bg-cream px-6 py-[clamp(64px,9vw,112px)]">
+    <section className="bg-cream px-5 py-[clamp(64px,9vw,112px)] sm:px-6">
       <div className="mx-auto max-w-container">
         <h2 className="mb-3 font-display text-[clamp(28px,4vw,40px)] font-bold leading-[1.15] tracking-tight text-blu">
           I lavori parlano da soli
@@ -51,10 +51,10 @@ export function GalleriaSection() {
         <p className="mb-9 max-w-[64ch] text-lg leading-relaxed">
           Una selezione di interventi recenti in zona, prima e dopo.
         </p>
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(310px,1fr))] gap-5">
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-[repeat(auto-fill,minmax(min(100%,310px),1fr))]">
           {items.map((g) => (
             <figure key={g.id} className="m-0 overflow-hidden rounded-[14px] border border-border bg-[#FFFDF9]">
-              <div className="grid grid-cols-2 gap-0.5">
+              <div className="grid grid-cols-[repeat(2,minmax(0,1fr))] gap-0.5">
                 <GalleryPanel label={g.label} src={g.before} comune={g.comune} side="before" />
                 <GalleryPanel label={g.label} src={g.after} comune={g.comune} side="after" />
               </div>

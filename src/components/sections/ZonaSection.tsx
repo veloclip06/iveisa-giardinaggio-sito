@@ -5,7 +5,7 @@ export function ZonaSection() {
   const { waSecondeCase } = useContactLinks();
 
   return (
-    <section id="zona" className="bg-cream px-6 py-[clamp(64px,9vw,112px)]">
+    <section id="zona" className="bg-cream px-5 py-[clamp(64px,9vw,112px)] sm:px-6">
       <div className="mx-auto max-w-[820px] text-center">
         <h2 className="mb-3.5 font-display text-[clamp(28px,4vw,40px)] font-bold leading-[1.15] tracking-tight text-blu">
           Dove lavoriamo

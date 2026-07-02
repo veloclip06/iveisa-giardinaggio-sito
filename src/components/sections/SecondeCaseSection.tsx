@@ -13,8 +13,8 @@ export function SecondeCaseSection() {
   const { waSecondeCase } = useContactLinks();
 
   return (
-    <section className="bg-cream px-6 py-[clamp(64px,9vw,112px)]">
-      <div className="mx-auto grid max-w-container grid-cols-1 items-center gap-[clamp(36px,5vw,64px)] min-[420px]:grid-cols-[repeat(auto-fit,minmax(min(100%,420px),1fr))]">
+    <section className="bg-cream px-5 py-[clamp(64px,9vw,112px)] sm:px-6">
+      <div className="mx-auto grid max-w-container grid-cols-1 items-center gap-[clamp(36px,5vw,64px)] md:grid-cols-2">
         <div>
           <h2 className="mb-5 text-balance font-display text-[clamp(28px,4vw,40px)] font-bold leading-[1.15] tracking-tight text-blu">
             Hai una casa in Valdelsa ma vivi altrove? Il giardino è in buone mani.

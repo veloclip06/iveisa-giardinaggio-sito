@@ -17,12 +17,12 @@ export function RecensioniSection() {
   });
 
   return (
-    <section className="bg-cream-dark px-6 py-[clamp(64px,9vw,112px)]">
+    <section className="bg-cream-dark px-5 py-[clamp(64px,9vw,112px)] sm:px-6">
       <div className="mx-auto max-w-container">
         <h2 className="mb-9 font-display text-[clamp(28px,4vw,40px)] font-bold leading-[1.15] tracking-tight text-blu">
           Cosa dicono i clienti
         </h2>
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(290px,1fr))] gap-[18px]">
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,290px),1fr))] gap-[18px]">
           {items.map((r) => (
             <div
               key={r.id}

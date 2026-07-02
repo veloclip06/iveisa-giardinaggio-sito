@@ -13,7 +13,7 @@ export function ManutenzioneSection() {
   const { waManutenzione } = useContactLinks();
 
   return (
-    <section id="manutenzione" className="bg-blu px-6 py-[clamp(72px,10vw,120px)]">
+    <section id="manutenzione" className="bg-blu px-5 py-[clamp(72px,10vw,120px)] sm:px-6">
       <div className="mx-auto max-w-[900px]">
         <p className="mb-3.5 font-display text-sm font-bold uppercase tracking-[0.12em] text-gold-light">
           La formula che preferiscono i nostri clienti

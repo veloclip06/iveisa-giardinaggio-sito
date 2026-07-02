@@ -6,7 +6,7 @@ export function Footer() {
   const { phone, telHref, waGenerico, email, emailHref, hasEmail, legalRow } = useContactLinks();
 
   return (
-    <footer className="bg-blu-scuro px-6 py-12 pb-10">
+    <footer className="bg-blu-scuro px-5 py-12 pb-10 sm:px-6">
       <div className="mx-auto flex max-w-container flex-wrap justify-between gap-7">
         <div className="max-w-[420px]">
           <p className="mb-1.5 font-display text-lg font-bold text-[#F7F3EA]">
