@@ -8,3 +8,9 @@ Sito vetrina realizzato con Vite, React, TypeScript e Tailwind CSS.
 npm install
 npm run dev
 ```
+
+## Build di produzione
+
+```
+npm run build
+```
